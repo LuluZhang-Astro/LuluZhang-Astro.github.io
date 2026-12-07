@@ -111,13 +111,13 @@ input, select, textarea {
 		-ms-transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
 		transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
 		border-bottom: dotted 1px;
-		color: #000080;
+		color: #174A70;
 		text-decoration: none;
 	}
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: #000080 !important;
+			color: #174A70 !important;
 			text-decoration: none;
 		}
 
@@ -1841,7 +1841,7 @@ input, select, textarea {
 		input[type="email"]:focus,
 		select:focus,
 		textarea:focus {
-			border-color: #000080;
+			border-color: #174A70;
 		}
 
 	select {
@@ -1946,7 +1946,7 @@ input, select, textarea {
 
 		input[type="checkbox"]:focus + label:before,
 		input[type="radio"]:focus + label:before {
-			border-color: #000080;
+			border-color: #174A70;
 		}
 
 	input[type="checkbox"] + label:before {
@@ -2464,17 +2464,17 @@ input, select, textarea {
 		input[type="reset"]:hover,
 		input[type="button"]:hover,
 		.button:hover {
-			border-color: #000080;
-			color: #000080 !important;
+			border-color: #174A70;
+			color: #174A70 !important;
 		}
 
 		input[type="submit"]:active,
 		input[type="reset"]:active,
 		input[type="button"]:active,
 		.button:active {
-			background-color: rgba(73, 191, 157, 0.1);
-			border-color: #000080;
-			color: #000080 !important;
+			background-color: rgba(23, 74, 112, 0.1);
+			border-color: #174A70;
+			color: #174A70 !important;
 		}
 
 		input[type="submit"].icon,
@@ -2517,8 +2517,8 @@ input, select, textarea {
 		input[type="reset"].primary,
 		input[type="button"].primary,
 		.button.primary {
-			background-color: #000080;
-			border-color: #000080;
+			background-color: #174A70;
+			border-color: #174A70;
 			color: #ffffff !important;
 		}
 
@@ -2526,16 +2526,16 @@ input, select, textarea {
 			input[type="reset"].primary:hover,
 			input[type="button"].primary:hover,
 			.button.primary:hover {
-				background-color: #012169;
-				border-color: #012169;
+				background-color: #555B61;
+				border-color: #555B61;
 			}
 
 			input[type="submit"].primary:active,
 			input[type="reset"].primary:active,
 			input[type="button"].primary:active,
 			.button.primary:active {
-				background-color: #000080;
-				border-color: #000080;
+				background-color: #174A70;
+				border-color: #174A70;
 			}
 
 		input[type="submit"].disabled, input[type="submit"]:disabled,
