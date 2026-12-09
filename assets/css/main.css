@@ -2055,7 +2055,7 @@ input, select, textarea {
 			display: block;
 			height: 100%;
 			left: 0;
-			opacity: 0.5;
+			opacity: 0;
 			position: absolute;
 			top: 0;
 			width: 100%;
@@ -2596,11 +2596,11 @@ input, select, textarea {
 		background-image: url("images/overlay.png"), url("../../images/bg.jpg");
 		background-position: top left,							top left;
 		background-repeat: repeat,								no-repeat;
-		background-size: auto,								150%;
+		background-size: 0,								250%;
 		color: rgba(255, 255, 255, 0.5);
 		height: 100%;
 		left: 0;
-		padding: 8em 4em;
+		padding: 8em 1em;
 		position: fixed;
 		text-align: right;
 		top: 0;
@@ -2655,7 +2655,7 @@ input, select, textarea {
 
 	#footer .copyright {
 		color: rgba(255, 255, 255, 0.4);
-		font-size: 0.8em;
+		font-size: 0.9em;
 		list-style: none;
 		margin: 1em 0 0 0;
 		padding: 0;
@@ -3081,7 +3081,7 @@ input, select, textarea {
 				background-image: url("images/overlay.png"), url("../../images/bg.jpg");
 				background-position: top left,						bottom center;
 				background-repeat: repeat,							no-repeat;
-				background-size: auto,							cover;
+				background-size: 0,							cover;
 				bottom: auto;
 				left: auto;
 				padding: 4em 4em 6em 4em;
